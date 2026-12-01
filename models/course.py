@@ -2,7 +2,7 @@ from dataclasses import dataclass, field
 
 
 @dataclass
-class Course:
+class Course: 
     courseID: str
     title: str
     teacher: object

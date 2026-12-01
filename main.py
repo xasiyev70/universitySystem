@@ -11,7 +11,7 @@ while True:
     print("6. Show Courses")
     print("7. Find Student")
     print("8. Find Course")
-    print("9. Find Teacher")
+    print("9. Find Teacher") 
     print("10. Enroll Student")
     print("11. Show Enrollments")
     print("12. Remove Student")
